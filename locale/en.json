@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Permanent session delete",
+    "description": "Adds “Delete permanently…” to a session's right-click menu. After you confirm, it deletes that session's stored conversation history from this computer, including its saved title and workspace link, and cascades to sub-sessions it created. Running sessions are refused; idle sessions can be deleted, and deleting the conversation on screen opens a fresh session. Unlike Archive, deletion cannot be undone. Files the session created in your folders are not touched."
+  }
+}

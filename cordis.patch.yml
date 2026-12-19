@@ -1,0 +1,4 @@
+- insert:
+    - id: session-hard-delete
+      name: '@local/session-hard-delete'
+      config: {}
